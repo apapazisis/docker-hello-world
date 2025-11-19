@@ -9,6 +9,7 @@ REPOSITORY               TAG       IMAGE ID        CREATED          VIRTUAL SIZE
 crccheck/hello-world     latest    2b28c6ad8d1b    4 months ago     1.2MB
 ```
 
+
 I made this initially because there were lots of scenarios where I wanted a
 Docker container that speaks HTTP, but every guide used images that took
 seconds to download. Armed with a tiny Docker image, I could test things in a
